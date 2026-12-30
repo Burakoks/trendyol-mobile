@@ -1,1 +1,1 @@
-#trendyol
+#trendyol_mobile
